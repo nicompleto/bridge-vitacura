@@ -1,1 +1,1 @@
-window.__bvDatos=window.__bvDatos||{};window.__bvDatos["handicap_resumen"]=[{"lista":509,"cruzados":343,"analizados":161,"desde":"2025-01-01","min_torneos":15,"correlacion":-0.85,"pendiente":-2.12,"victorias_0a2":33.2,"jugadores_0a2":12.4}];
+window.__bvDatos=window.__bvDatos||{};window.__bvDatos["handicap_resumen"]=[{"lista":509,"cruzados":343,"analizados":162,"desde":"2025-01-01","min_torneos":15,"correlacion":-0.85,"pendiente":-2.12,"victorias_0a2":33.2,"jugadores_0a2":12.3}];
