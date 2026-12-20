@@ -1,1 +1,1 @@
-window.__bvDatos=window.__bvDatos||{};window.__bvDatos["ultimo_torneo"]=[{"id_torneo":"2026-12-17","fecha":"17 de dic de 2026","dia":"Jueves","torneo":"Jueves - Copa Navidad","parejas":52,"manos":27,"dificultad":0.5}];
+window.__bvDatos=window.__bvDatos||{};window.__bvDatos["ultimo_torneo"]=[{"id_torneo":"2026-12-19","fecha":"19 de dic de 2026","dia":"Sábado","torneo":"Matinee-Sabado-Parejas","parejas":27,"manos":27,"dificultad":-1.0}];
